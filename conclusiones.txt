@@ -1,0 +1,23 @@
+Conclusiones de la prueba de login API
+=====================================
+
+1. Tiempo de respuesta:
+   - El promedio de respuesta fue de ~410–420ms.
+   - El 95% de las requests se completaron por debajo de 1.5s, cumpliendo el umbral esperado.
+
+2. Tasa de errores:
+   - La tasa de errores de requests fallidas estuvo entre 15% y 18%.
+   - Todos los checks de validación de token y status 200 fallaron.
+
+3. Usuarios válidos:
+   - Ningún usuario logró autenticarse correctamente según los logs de consola.
+   - Usuarios probados: donero, kevinryan, johnd, derek, mor_2314.
+
+4. Observaciones:
+   - La API respondió a las solicitudes, pero no devolvió tokens válidos.
+   - Esto indica que puede haber un problema en la API o en la forma en que se construye el payload de login.
+
+5. Recomendaciones:
+   - Revisar la API de login y asegurar que los usuarios enviados sean válidos.
+   - Añadir logs en el script para identificar solicitudes fallidas y errores específicos.
+   - Los reportes JSON generados pueden ser utilizados para análisis más detallados y visualización en dashboards como Grafana.
